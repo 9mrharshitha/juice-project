@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍹 Juicy Lounge</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html" class="active">Order</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <h2>Your Cart</h2>
+
+   
+    <input type="text" id="customerName" placeholder="Enter your name">
+    <br><br>
+
+    <div id="cart"></div>
+
+  
+    <h3 id="total"></h3>
+
+    <br>
+
+   
+    <button onclick="clearCart()">Clear Cart</button>
+    <button onclick="placeOrder()">Place Order</button>
+
+</div>
+
+<footer>
+    © 2026 Juicy Lounge
+</footer>
+
+
+<script src="script.js"></script>
+
+
+<script>
+    showCart();
+</script>
+
+</body>
+</html>

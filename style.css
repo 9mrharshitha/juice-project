@@ -1,0 +1,96 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#fffdf8;
+}
+
+header{
+    background:#f4a261;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    margin:10px;
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:30px;
+    background:#fdebd0;
+}
+.hero img{
+    width:300px;
+    border-radius:10px;
+}
+
+.container{
+    text-align:center;
+    padding:30px;
+}
+
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+.categories div{
+    background:#ffe5b4;
+    padding:20px;
+    border-radius:50%;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.features{
+    display:flex;
+    justify-content:space-around;
+    background:#fff3cd;
+    padding:20px;
+}
+
+.offer{
+    background:#e6f4ea;
+    text-align:center;
+    padding:10px;
+}
+
+button{
+    background:green;
+    color:white;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin-top: 260px;
+}
